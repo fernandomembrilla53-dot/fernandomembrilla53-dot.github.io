@@ -1,0 +1,1 @@
+{"actorSpecification":1,"name":"bm-auditor-conciliacion","title":"BM Auditor — Invoice & Payment Reconciliation","version":"0.1","buildTag":"latest","input":"./input_schema.json","dockerfile":"../Dockerfile","readme":"../README.md"}
