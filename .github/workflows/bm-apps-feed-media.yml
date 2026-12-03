@@ -15,6 +15,7 @@ jobs:
       - name: Render three square videos and nine carousel images
         run: |
           python -m pip install Pillow
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
           python bm-apps/media/render-feed.py
           test "$(find bm-apps/media/feed -name '*.mp4' | wc -l)" = 3
           test "$(find bm-apps/media/feed -name '*.jpg' | wc -l)" = 9
