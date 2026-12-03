@@ -1,0 +1,194 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>40 practical Apify input examples | BM-Apps</title><meta name="description" content="Fictional, authorized input examples for eight business tools. Copy the JSON into the Actor input; check fees and limitations before executing."><meta name="robots" content="index,follow"><link rel="canonical" href="https://fernandomembrilla53-dot.github.io/bm-apps/examples/"><meta property="og:title" content="40 practical Apify input examples"><meta property="og:description" content="Fictional, authorized input examples for eight business tools. Copy the JSON into the Actor input; check fees and limitations before executing."><meta property="og:type" content="website"><style>*{box-sizing:border-box}body{margin:0;background:#101820;color:#e8eef4;font:16px/1.6 system-ui,sans-serif}main{max-width:1050px;margin:auto;padding:32px 20px}a{color:#a8e4d3}h1{line-height:1.1;font-size:clamp(2rem,5vw,3rem)}h2{margin-top:2rem}pre{overflow:auto;background:#192630;padding:12px;border-radius:8px;font-size:13px}details{background:#192630;margin:12px 0;padding:14px;border-radius:8px}summary{cursor:pointer;font-weight:600}p{color:#c2cdd6}a:focus-visible{outline:3px solid #ffcf73}</style></head><body><main><nav><a href="../">BM-Apps catalog</a></nav><h1>40 practical Apify input examples</h1><p>Fictional, authorized input examples for eight business tools. Copy the JSON into the Actor input; check fees and limitations before executing.</p><p lang="es">40 ejemplos de datos ficticios para ocho herramientas. Copiá el JSON en la entrada del Actor; verificá costos y límites antes de ejecutar. No representan clientes, ventas ni resultados reales.</p><p>These are input examples, not verified Apify public tasks. Do not submit confidential data. Each execution may incur fees. <a href="examples.json">Download all examples (JSON)</a>.</p><h2><a href="https://apify.com/fernando_membrilla/bm-tender-watch">bm tender watch</a></h2><details><summary>Construction tender notice monitoring</summary><p>Track changes in a fictional static tender notice. Replace the URL with authorized public pages and retain the watchlist name for subsequent runs.</p><pre><code>{
+  &quot;startUrls&quot;: [
+    {
+      &quot;url&quot;: &quot;https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/tender-construction.html&quot;
+    }
+  ],
+  &quot;monitorName&quot;: &quot;demo-construction&quot;,
+  &quot;keywords&quot;: &quot;construction, obra&quot;
+}</code></pre></details><details><summary>Medical supplies procurement monitoring</summary><p>Track changes in a fictional static tender notice. Replace the URL with authorized public pages and retain the watchlist name for subsequent runs.</p><pre><code>{
+  &quot;startUrls&quot;: [
+    {
+      &quot;url&quot;: &quot;https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/tender-medical-supplies.html&quot;
+    }
+  ],
+  &quot;monitorName&quot;: &quot;demo-medical-supplies&quot;,
+  &quot;keywords&quot;: &quot;medical, insumos&quot;
+}</code></pre></details><details><summary>IT services procurement monitoring</summary><p>Track changes in a fictional static tender notice. Replace the URL with authorized public pages and retain the watchlist name for subsequent runs.</p><pre><code>{
+  &quot;startUrls&quot;: [
+    {
+      &quot;url&quot;: &quot;https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/tender-it-services.html&quot;
+    }
+  ],
+  &quot;monitorName&quot;: &quot;demo-it-services&quot;,
+  &quot;keywords&quot;: &quot;software, technology&quot;
+}</code></pre></details><details><summary>Transport tender notice monitoring</summary><p>Track changes in a fictional static tender notice. Replace the URL with authorized public pages and retain the watchlist name for subsequent runs.</p><pre><code>{
+  &quot;startUrls&quot;: [
+    {
+      &quot;url&quot;: &quot;https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/tender-transport.html&quot;
+    }
+  ],
+  &quot;monitorName&quot;: &quot;demo-transport&quot;,
+  &quot;keywords&quot;: &quot;transport, logística&quot;
+}</code></pre></details><details><summary>School food procurement monitoring</summary><p>Track changes in a fictional static tender notice. Replace the URL with authorized public pages and retain the watchlist name for subsequent runs.</p><pre><code>{
+  &quot;startUrls&quot;: [
+    {
+      &quot;url&quot;: &quot;https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/tender-school-food.html&quot;
+    }
+  ],
+  &quot;monitorName&quot;: &quot;demo-school-food&quot;,
+  &quot;keywords&quot;: &quot;food, alimentos&quot;
+}</code></pre></details><h2><a href="https://apify.com/fernando_membrilla/bm-product-schema-extractor">bm product schema extractor</a></h2><details><summary>Extract a single product offer</summary><p>Inspect structured product markup on a synthetic page hosted by BM-Apps. Results depend on actual markup; does not verify checkout prices.</p><pre><code>{
+  &quot;startUrls&quot;: [
+    {
+      &quot;url&quot;: &quot;https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/product-single-offer.html&quot;
+    }
+  ]
+}</code></pre></details><details><summary>Extract out-of-stock product data</summary><p>Inspect structured product markup on a synthetic page hosted by BM-Apps. Results depend on actual markup; does not verify checkout prices.</p><pre><code>{
+  &quot;startUrls&quot;: [
+    {
+      &quot;url&quot;: &quot;https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/product-stock-status.html&quot;
+    }
+  ]
+}</code></pre></details><details><summary>Extract multiple product offers</summary><p>Inspect structured product markup on a synthetic page hosted by BM-Apps. Results depend on actual markup; does not verify checkout prices.</p><pre><code>{
+  &quot;startUrls&quot;: [
+    {
+      &quot;url&quot;: &quot;https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/product-multiple-offers.html&quot;
+    }
+  ]
+}</code></pre></details><details><summary>Extract product JSON-LD in a graph</summary><p>Inspect structured product markup on a synthetic page hosted by BM-Apps. Results depend on actual markup; does not verify checkout prices.</p><pre><code>{
+  &quot;startUrls&quot;: [
+    {
+      &quot;url&quot;: &quot;https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/product-graph.html&quot;
+    }
+  ]
+}</code></pre></details><details><summary>Identify missing Product JSON-LD</summary><p>Inspect structured product markup on a synthetic page hosted by BM-Apps. Results depend on actual markup; does not verify checkout prices.</p><pre><code>{
+  &quot;startUrls&quot;: [
+    {
+      &quot;url&quot;: &quot;https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/product-missing-schema.html&quot;
+    }
+  ]
+}</code></pre></details><h2><a href="https://apify.com/fernando_membrilla/bm-seo-page-audit">bm seo page audit</a></h2><details><summary>Check missing SEO metadata</summary><p>Audit an authorized BM-Apps demo URL for page-level metadata and markup. No ranking or indexing guarantee.</p><pre><code>{
+  &quot;startUrls&quot;: [
+    {
+      &quot;url&quot;: &quot;https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/seo-metadata.html&quot;
+    }
+  ]
+}</code></pre></details><details><summary>Audit multiple H1 headings</summary><p>Audit an authorized BM-Apps demo URL for page-level metadata and markup. No ranking or indexing guarantee.</p><pre><code>{
+  &quot;startUrls&quot;: [
+    {
+      &quot;url&quot;: &quot;https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/seo-headings.html&quot;
+    }
+  ]
+}</code></pre></details><details><summary>Find missing image alt attributes</summary><p>Audit an authorized BM-Apps demo URL for page-level metadata and markup. No ranking or indexing guarantee.</p><pre><code>{
+  &quot;startUrls&quot;: [
+    {
+      &quot;url&quot;: &quot;https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/seo-alt.html&quot;
+    }
+  ]
+}</code></pre></details><details><summary>Inspect a canonical URL</summary><p>Audit an authorized BM-Apps demo URL for page-level metadata and markup. No ranking or indexing guarantee.</p><pre><code>{
+  &quot;startUrls&quot;: [
+    {
+      &quot;url&quot;: &quot;https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/seo-canonical.html&quot;
+    }
+  ]
+}</code></pre></details><details><summary>Count structured data blocks</summary><p>Audit an authorized BM-Apps demo URL for page-level metadata and markup. No ranking or indexing guarantee.</p><pre><code>{
+  &quot;startUrls&quot;: [
+    {
+      &quot;url&quot;: &quot;https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/seo-structured.html&quot;
+    }
+  ]
+}</code></pre></details><h2><a href="https://apify.com/fernando_membrilla/bm-catalog-reconcile">bm catalog reconcile</a></h2><details><summary>Compare supplier price changes</summary><p>Compare synthetic supplier catalog snapshots with the same currency. Reports SKU and numeric price differences; does not update inventory.</p><pre><code>{
+  &quot;oldCsv&quot;: &quot;sku,price\nA,10\nB,20&quot;,
+  &quot;newCsv&quot;: &quot;sku,price\nA,12\nB,20&quot;
+}</code></pre></details><details><summary>Detect new supplier SKUs</summary><p>Compare synthetic supplier catalog snapshots with the same currency. Reports SKU and numeric price differences; does not update inventory.</p><pre><code>{
+  &quot;oldCsv&quot;: &quot;sku,price\nA,10&quot;,
+  &quot;newCsv&quot;: &quot;sku,price\nA,10\nB,20&quot;
+}</code></pre></details><details><summary>Detect discontinued inventory SKUs</summary><p>Compare synthetic supplier catalog snapshots with the same currency. Reports SKU and numeric price differences; does not update inventory.</p><pre><code>{
+  &quot;oldCsv&quot;: &quot;sku,price\nA,10\nB,20&quot;,
+  &quot;newCsv&quot;: &quot;sku,price\nA,10&quot;
+}</code></pre></details><details><summary>Compare inventory additions and removals</summary><p>Compare synthetic supplier catalog snapshots with the same currency. Reports SKU and numeric price differences; does not update inventory.</p><pre><code>{
+  &quot;oldCsv&quot;: &quot;sku,price\nA,10\nB,20&quot;,
+  &quot;newCsv&quot;: &quot;sku,price\nA,15\nC,25&quot;
+}</code></pre></details><details><summary>Compare semicolon-delimited price lists</summary><p>Compare synthetic supplier catalog snapshots with the same currency. Reports SKU and numeric price differences; does not update inventory.</p><pre><code>{
+  &quot;oldCsv&quot;: &quot;item;amount\nA;10\nB;20&quot;,
+  &quot;newCsv&quot;: &quot;item;amount\nA;11\nC;30&quot;,
+  &quot;delimiter&quot;: &quot;;&quot;,
+  &quot;skuColumn&quot;: &quot;item&quot;,
+  &quot;priceColumn&quot;: &quot;amount&quot;
+}</code></pre></details><h2><a href="https://apify.com/fernando_membrilla/bm-csv-quality-audit">bm csv quality audit</a></h2><details><summary>Find duplicate product SKU keys</summary><p>Validate a fictional CSV for duplicate business keys or missing required values. Reports issues rather than repairing records.</p><pre><code>{
+  &quot;csvText&quot;: &quot;sku,category\nA,Tools\nA,Tools&quot;,
+  &quot;keyColumn&quot;: &quot;sku&quot;,
+  &quot;requiredColumns&quot;: &quot;sku,category&quot;,
+  &quot;delimiter&quot;: &quot;,&quot;
+}</code></pre></details><details><summary>Detect missing required category fields</summary><p>Validate a fictional CSV for duplicate business keys or missing required values. Reports issues rather than repairing records.</p><pre><code>{
+  &quot;csvText&quot;: &quot;sku,category\nA,\nB,Tools&quot;,
+  &quot;keyColumn&quot;: &quot;sku&quot;,
+  &quot;requiredColumns&quot;: &quot;sku,category&quot;,
+  &quot;delimiter&quot;: &quot;,&quot;
+}</code></pre></details><details><summary>Find case-insensitive duplicate keys</summary><p>Validate a fictional CSV for duplicate business keys or missing required values. Reports issues rather than repairing records.</p><pre><code>{
+  &quot;csvText&quot;: &quot;sku,category\nABC,Tools\nabc,Tools&quot;,
+  &quot;keyColumn&quot;: &quot;sku&quot;,
+  &quot;requiredColumns&quot;: &quot;sku,category&quot;,
+  &quot;delimiter&quot;: &quot;,&quot;
+}</code></pre></details><details><summary>Check synthetic CRM import identifiers</summary><p>Validate a fictional CSV for duplicate business keys or missing required values. Reports issues rather than repairing records.</p><pre><code>{
+  &quot;csvText&quot;: &quot;record_id,segment\nR1,Wholesale\nR2,\nR1,Retail&quot;,
+  &quot;keyColumn&quot;: &quot;record_id&quot;,
+  &quot;requiredColumns&quot;: &quot;record_id,segment&quot;,
+  &quot;delimiter&quot;: &quot;,&quot;
+}</code></pre></details><details><summary>Check semicolon CSV data quality</summary><p>Validate a fictional CSV for duplicate business keys or missing required values. Reports issues rather than repairing records.</p><pre><code>{
+  &quot;csvText&quot;: &quot;sku;category;price\nA;Tools;10\nB;;20&quot;,
+  &quot;keyColumn&quot;: &quot;sku&quot;,
+  &quot;requiredColumns&quot;: &quot;sku,category,price&quot;,
+  &quot;delimiter&quot;: &quot;;&quot;
+}</code></pre></details><h2><a href="https://apify.com/fernando_membrilla/bm-sitemap-diff">bm sitemap diff</a></h2><details><summary>Find new URLs after website release</summary><p>Compare fictional XML sitemap snapshots. A changed lastmod is not proof of changed content; no crawling or indexing test.</p><pre><code>{
+  &quot;previousXml&quot;: &quot;&lt;urlset xmlns=\&quot;http://www.sitemaps.org/schemas/sitemap/0.9\&quot;&gt;&lt;url&gt;&lt;loc&gt;https://example.com/a&lt;/loc&gt;&lt;/url&gt;&lt;/urlset&gt;&quot;,
+  &quot;currentXml&quot;: &quot;&lt;urlset xmlns=\&quot;http://www.sitemaps.org/schemas/sitemap/0.9\&quot;&gt;&lt;url&gt;&lt;loc&gt;https://example.com/a&lt;/loc&gt;&lt;/url&gt;&lt;url&gt;&lt;loc&gt;https://example.com/b&lt;/loc&gt;&lt;/url&gt;&lt;/urlset&gt;&quot;,
+  &quot;includeUnchanged&quot;: false
+}</code></pre></details><details><summary>Find removed URLs after migration</summary><p>Compare fictional XML sitemap snapshots. A changed lastmod is not proof of changed content; no crawling or indexing test.</p><pre><code>{
+  &quot;previousXml&quot;: &quot;&lt;urlset xmlns=\&quot;http://www.sitemaps.org/schemas/sitemap/0.9\&quot;&gt;&lt;url&gt;&lt;loc&gt;https://example.com/a&lt;/loc&gt;&lt;/url&gt;&lt;url&gt;&lt;loc&gt;https://example.com/b&lt;/loc&gt;&lt;/url&gt;&lt;/urlset&gt;&quot;,
+  &quot;currentXml&quot;: &quot;&lt;urlset xmlns=\&quot;http://www.sitemaps.org/schemas/sitemap/0.9\&quot;&gt;&lt;url&gt;&lt;loc&gt;https://example.com/a&lt;/loc&gt;&lt;/url&gt;&lt;/urlset&gt;&quot;,
+  &quot;includeUnchanged&quot;: false
+}</code></pre></details><details><summary>Detect changed sitemap lastmod dates</summary><p>Compare fictional XML sitemap snapshots. A changed lastmod is not proof of changed content; no crawling or indexing test.</p><pre><code>{
+  &quot;previousXml&quot;: &quot;&lt;urlset xmlns=\&quot;http://www.sitemaps.org/schemas/sitemap/0.9\&quot;&gt;&lt;url&gt;&lt;loc&gt;https://example.com/a&lt;/loc&gt;&lt;lastmod&gt;2026-01-01&lt;/lastmod&gt;&lt;/url&gt;&lt;/urlset&gt;&quot;,
+  &quot;currentXml&quot;: &quot;&lt;urlset xmlns=\&quot;http://www.sitemaps.org/schemas/sitemap/0.9\&quot;&gt;&lt;url&gt;&lt;loc&gt;https://example.com/a&lt;/loc&gt;&lt;lastmod&gt;2026-02-01&lt;/lastmod&gt;&lt;/url&gt;&lt;/urlset&gt;&quot;,
+  &quot;includeUnchanged&quot;: false
+}</code></pre></details><details><summary>Compare sitemap snapshots after migration</summary><p>Compare fictional XML sitemap snapshots. A changed lastmod is not proof of changed content; no crawling or indexing test.</p><pre><code>{
+  &quot;previousXml&quot;: &quot;&lt;urlset xmlns=\&quot;http://www.sitemaps.org/schemas/sitemap/0.9\&quot;&gt;&lt;url&gt;&lt;loc&gt;https://example.com/a&lt;/loc&gt;&lt;/url&gt;&lt;url&gt;&lt;loc&gt;https://example.com/b&lt;/loc&gt;&lt;/url&gt;&lt;/urlset&gt;&quot;,
+  &quot;currentXml&quot;: &quot;&lt;urlset xmlns=\&quot;http://www.sitemaps.org/schemas/sitemap/0.9\&quot;&gt;&lt;url&gt;&lt;loc&gt;https://example.com/a&lt;/loc&gt;&lt;/url&gt;&lt;url&gt;&lt;loc&gt;https://example.com/c&lt;/loc&gt;&lt;/url&gt;&lt;/urlset&gt;&quot;,
+  &quot;includeUnchanged&quot;: false
+}</code></pre></details><details><summary>Include unchanged URLs in sitemap report</summary><p>Compare fictional XML sitemap snapshots. A changed lastmod is not proof of changed content; no crawling or indexing test.</p><pre><code>{
+  &quot;previousXml&quot;: &quot;&lt;urlset xmlns=\&quot;http://www.sitemaps.org/schemas/sitemap/0.9\&quot;&gt;&lt;url&gt;&lt;loc&gt;https://example.com/a&lt;/loc&gt;&lt;/url&gt;&lt;url&gt;&lt;loc&gt;https://example.com/b&lt;/loc&gt;&lt;/url&gt;&lt;/urlset&gt;&quot;,
+  &quot;currentXml&quot;: &quot;&lt;urlset xmlns=\&quot;http://www.sitemaps.org/schemas/sitemap/0.9\&quot;&gt;&lt;url&gt;&lt;loc&gt;https://example.com/a&lt;/loc&gt;&lt;/url&gt;&lt;url&gt;&lt;loc&gt;https://example.com/c&lt;/loc&gt;&lt;/url&gt;&lt;/urlset&gt;&quot;,
+  &quot;includeUnchanged&quot;: true
+}</code></pre></details><h2><a href="https://apify.com/fernando_membrilla/bm-shopify-catalog-analyzer">bm shopify catalog analyzer</a></h2><details><summary>Find duplicate SKUs in Shopify exports</summary><p>Audit a fictional Shopify export for catalog quality before importing. No store credentials or modifications; advisory findings only.</p><pre><code>{
+  &quot;catalogCsv&quot;: &quot;URL handle,Title,SKU,Price,Compare-at price,Product image URL,SEO title,SEO description,Option1 value\nshirt,Shirt,S1,20,30,https://example.com/a.jpg,Shirt,Demo shirt,Small\nhat,Hat,S1,15,20,https://example.com/b.jpg,Hat,Demo hat,Default Title&quot;,
+  &quot;language&quot;: &quot;en&quot;
+}</code></pre></details><details><summary>Review invalid Shopify variant prices</summary><p>Audit a fictional Shopify export for catalog quality before importing. No store credentials or modifications; advisory findings only.</p><pre><code>{
+  &quot;catalogCsv&quot;: &quot;URL handle,Title,SKU,Price,Compare-at price,Product image URL,SEO title,SEO description,Option1 value\nshirt,Shirt,S1,invalid,30,https://example.com/a.jpg,Shirt,Demo shirt,Small&quot;,
+  &quot;language&quot;: &quot;en&quot;
+}</code></pre></details><details><summary>Check Shopify compare-at price consistency</summary><p>Audit a fictional Shopify export for catalog quality before importing. No store credentials or modifications; advisory findings only.</p><pre><code>{
+  &quot;catalogCsv&quot;: &quot;URL handle,Title,SKU,Price,Compare-at price,Product image URL,SEO title,SEO description,Option1 value\nshirt,Shirt,S1,30,20,https://example.com/a.jpg,Shirt,Demo shirt,Small&quot;,
+  &quot;language&quot;: &quot;en&quot;
+}</code></pre></details><details><summary>Find missing Shopify product images</summary><p>Audit a fictional Shopify export for catalog quality before importing. No store credentials or modifications; advisory findings only.</p><pre><code>{
+  &quot;catalogCsv&quot;: &quot;URL handle,Title,SKU,Price,Compare-at price,Product image URL,SEO title,SEO description,Option1 value\nshirt,Shirt,S1,20,30,,Shirt,Demo shirt,Small&quot;,
+  &quot;language&quot;: &quot;en&quot;
+}</code></pre></details><details><summary>Review missing Shopify SEO fields</summary><p>Audit a fictional Shopify export for catalog quality before importing. No store credentials or modifications; advisory findings only.</p><pre><code>{
+  &quot;catalogCsv&quot;: &quot;URL handle,Title,SKU,Price,Compare-at price,Product image URL,SEO title,SEO description,Option1 value\nshirt,Shirt,S1,20,30,https://example.com/a.jpg,,,Small&quot;,
+  &quot;language&quot;: &quot;en&quot;
+}</code></pre></details><h2><a href="https://apify.com/fernando_membrilla/bm-auditor-conciliacion">bm auditor conciliacion</a></h2><details><summary>Reconcile fully paid invoices</summary><p>Reconcile fictional invoice and payment IDs with positive amounts in one currency. Review discrepancies manually; no accounting certification.</p><pre><code>{
+  &quot;facturas&quot;: &quot;id,importe\nI1,100&quot;,
+  &quot;pagos&quot;: &quot;id_pago,id_factura,importe\nP1,I1,100&quot;
+}</code></pre></details><details><summary>Find partially paid invoices</summary><p>Reconcile fictional invoice and payment IDs with positive amounts in one currency. Review discrepancies manually; no accounting certification.</p><pre><code>{
+  &quot;facturas&quot;: &quot;id,importe\nI1,100&quot;,
+  &quot;pagos&quot;: &quot;id_pago,id_factura,importe\nP1,I1,40&quot;
+}</code></pre></details><details><summary>Identify unpaid invoices</summary><p>Reconcile fictional invoice and payment IDs with positive amounts in one currency. Review discrepancies manually; no accounting certification.</p><pre><code>{
+  &quot;facturas&quot;: &quot;id,importe\nI1,100\nI2,80&quot;,
+  &quot;pagos&quot;: &quot;id_pago,id_factura,importe\nP1,I1,100&quot;
+}</code></pre></details><details><summary>Detect invoice overpayments</summary><p>Reconcile fictional invoice and payment IDs with positive amounts in one currency. Review discrepancies manually; no accounting certification.</p><pre><code>{
+  &quot;facturas&quot;: &quot;id,importe\nI1,100&quot;,
+  &quot;pagos&quot;: &quot;id_pago,id_factura,importe\nP1,I1,120&quot;
+}</code></pre></details><details><summary>Find payments without matching invoices</summary><p>Reconcile fictional invoice and payment IDs with positive amounts in one currency. Review discrepancies manually; no accounting certification.</p><pre><code>{
+  &quot;facturas&quot;: &quot;id,importe\nI1,100&quot;,
+  &quot;pagos&quot;: &quot;id_pago,id_factura,importe\nP1,I1,100\nP2,I9,20&quot;
+}</code></pre></details><footer><a href="../">All BM-Apps tools / Catálogo completo</a></footer></main></body></html>

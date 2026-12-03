@@ -17,7 +17,7 @@ jobs:
           import urllib.request, urllib.error, xml.etree.ElementTree as ET
           from html.parser import HTMLParser
           base='https://fernandomembrilla53-dot.github.io/bm-apps/'
-          paths=['','guides/ecommerce-catalog-audit.html','guides/seo-migration-checklist.html','guides/csv-data-quality-and-procurement.html','guides/n8n-csv-quality-workflow.html','sitemap.xml']
+          paths=['','guides/ecommerce-catalog-audit.html','guides/seo-migration-checklist.html','guides/csv-data-quality-and-procurement.html','guides/n8n-csv-quality-workflow.html','examples/','templates/','sitemap.xml']
           failed=False
           class Meta(HTMLParser):
               def __init__(self):

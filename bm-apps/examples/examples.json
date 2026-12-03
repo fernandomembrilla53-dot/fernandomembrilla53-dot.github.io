@@ -1,0 +1,475 @@
+[
+  {
+    "actor": "bm-tender-watch",
+    "name": "bm-example-tender-construction",
+    "title": "Construction tender notice monitoring",
+    "description": "Track changes in a fictional static tender notice. Replace the URL with authorized public pages and retain the watchlist name for subsequent runs.",
+    "input": {
+      "startUrls": [
+        {
+          "url": "https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/tender-construction.html"
+        }
+      ],
+      "monitorName": "demo-construction",
+      "keywords": "construction, obra"
+    }
+  },
+  {
+    "actor": "bm-tender-watch",
+    "name": "bm-example-tender-medical-supplies",
+    "title": "Medical supplies procurement monitoring",
+    "description": "Track changes in a fictional static tender notice. Replace the URL with authorized public pages and retain the watchlist name for subsequent runs.",
+    "input": {
+      "startUrls": [
+        {
+          "url": "https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/tender-medical-supplies.html"
+        }
+      ],
+      "monitorName": "demo-medical-supplies",
+      "keywords": "medical, insumos"
+    }
+  },
+  {
+    "actor": "bm-tender-watch",
+    "name": "bm-example-tender-it-services",
+    "title": "IT services procurement monitoring",
+    "description": "Track changes in a fictional static tender notice. Replace the URL with authorized public pages and retain the watchlist name for subsequent runs.",
+    "input": {
+      "startUrls": [
+        {
+          "url": "https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/tender-it-services.html"
+        }
+      ],
+      "monitorName": "demo-it-services",
+      "keywords": "software, technology"
+    }
+  },
+  {
+    "actor": "bm-tender-watch",
+    "name": "bm-example-tender-transport",
+    "title": "Transport tender notice monitoring",
+    "description": "Track changes in a fictional static tender notice. Replace the URL with authorized public pages and retain the watchlist name for subsequent runs.",
+    "input": {
+      "startUrls": [
+        {
+          "url": "https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/tender-transport.html"
+        }
+      ],
+      "monitorName": "demo-transport",
+      "keywords": "transport, logística"
+    }
+  },
+  {
+    "actor": "bm-tender-watch",
+    "name": "bm-example-tender-school-food",
+    "title": "School food procurement monitoring",
+    "description": "Track changes in a fictional static tender notice. Replace the URL with authorized public pages and retain the watchlist name for subsequent runs.",
+    "input": {
+      "startUrls": [
+        {
+          "url": "https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/tender-school-food.html"
+        }
+      ],
+      "monitorName": "demo-school-food",
+      "keywords": "food, alimentos"
+    }
+  },
+  {
+    "actor": "bm-product-schema-extractor",
+    "name": "bm-example-product-single-offer",
+    "title": "Extract a single product offer",
+    "description": "Inspect structured product markup on a synthetic page hosted by BM-Apps. Results depend on actual markup; does not verify checkout prices.",
+    "input": {
+      "startUrls": [
+        {
+          "url": "https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/product-single-offer.html"
+        }
+      ]
+    }
+  },
+  {
+    "actor": "bm-product-schema-extractor",
+    "name": "bm-example-product-stock-status",
+    "title": "Extract out-of-stock product data",
+    "description": "Inspect structured product markup on a synthetic page hosted by BM-Apps. Results depend on actual markup; does not verify checkout prices.",
+    "input": {
+      "startUrls": [
+        {
+          "url": "https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/product-stock-status.html"
+        }
+      ]
+    }
+  },
+  {
+    "actor": "bm-product-schema-extractor",
+    "name": "bm-example-product-multiple-offers",
+    "title": "Extract multiple product offers",
+    "description": "Inspect structured product markup on a synthetic page hosted by BM-Apps. Results depend on actual markup; does not verify checkout prices.",
+    "input": {
+      "startUrls": [
+        {
+          "url": "https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/product-multiple-offers.html"
+        }
+      ]
+    }
+  },
+  {
+    "actor": "bm-product-schema-extractor",
+    "name": "bm-example-product-graph",
+    "title": "Extract product JSON-LD in a graph",
+    "description": "Inspect structured product markup on a synthetic page hosted by BM-Apps. Results depend on actual markup; does not verify checkout prices.",
+    "input": {
+      "startUrls": [
+        {
+          "url": "https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/product-graph.html"
+        }
+      ]
+    }
+  },
+  {
+    "actor": "bm-product-schema-extractor",
+    "name": "bm-example-product-missing-schema",
+    "title": "Identify missing Product JSON-LD",
+    "description": "Inspect structured product markup on a synthetic page hosted by BM-Apps. Results depend on actual markup; does not verify checkout prices.",
+    "input": {
+      "startUrls": [
+        {
+          "url": "https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/product-missing-schema.html"
+        }
+      ]
+    }
+  },
+  {
+    "actor": "bm-seo-page-audit",
+    "name": "bm-example-seo-metadata",
+    "title": "Check missing SEO metadata",
+    "description": "Audit an authorized BM-Apps demo URL for page-level metadata and markup. No ranking or indexing guarantee.",
+    "input": {
+      "startUrls": [
+        {
+          "url": "https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/seo-metadata.html"
+        }
+      ]
+    }
+  },
+  {
+    "actor": "bm-seo-page-audit",
+    "name": "bm-example-seo-headings",
+    "title": "Audit multiple H1 headings",
+    "description": "Audit an authorized BM-Apps demo URL for page-level metadata and markup. No ranking or indexing guarantee.",
+    "input": {
+      "startUrls": [
+        {
+          "url": "https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/seo-headings.html"
+        }
+      ]
+    }
+  },
+  {
+    "actor": "bm-seo-page-audit",
+    "name": "bm-example-seo-alt",
+    "title": "Find missing image alt attributes",
+    "description": "Audit an authorized BM-Apps demo URL for page-level metadata and markup. No ranking or indexing guarantee.",
+    "input": {
+      "startUrls": [
+        {
+          "url": "https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/seo-alt.html"
+        }
+      ]
+    }
+  },
+  {
+    "actor": "bm-seo-page-audit",
+    "name": "bm-example-seo-canonical",
+    "title": "Inspect a canonical URL",
+    "description": "Audit an authorized BM-Apps demo URL for page-level metadata and markup. No ranking or indexing guarantee.",
+    "input": {
+      "startUrls": [
+        {
+          "url": "https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/seo-canonical.html"
+        }
+      ]
+    }
+  },
+  {
+    "actor": "bm-seo-page-audit",
+    "name": "bm-example-seo-structured",
+    "title": "Count structured data blocks",
+    "description": "Audit an authorized BM-Apps demo URL for page-level metadata and markup. No ranking or indexing guarantee.",
+    "input": {
+      "startUrls": [
+        {
+          "url": "https://fernandomembrilla53-dot.github.io/bm-apps/fixtures/seo-structured.html"
+        }
+      ]
+    }
+  },
+  {
+    "actor": "bm-catalog-reconcile",
+    "name": "bm-example-catalog-price",
+    "title": "Compare supplier price changes",
+    "description": "Compare synthetic supplier catalog snapshots with the same currency. Reports SKU and numeric price differences; does not update inventory.",
+    "input": {
+      "oldCsv": "sku,price\nA,10\nB,20",
+      "newCsv": "sku,price\nA,12\nB,20"
+    }
+  },
+  {
+    "actor": "bm-catalog-reconcile",
+    "name": "bm-example-catalog-added",
+    "title": "Detect new supplier SKUs",
+    "description": "Compare synthetic supplier catalog snapshots with the same currency. Reports SKU and numeric price differences; does not update inventory.",
+    "input": {
+      "oldCsv": "sku,price\nA,10",
+      "newCsv": "sku,price\nA,10\nB,20"
+    }
+  },
+  {
+    "actor": "bm-catalog-reconcile",
+    "name": "bm-example-catalog-removed",
+    "title": "Detect discontinued inventory SKUs",
+    "description": "Compare synthetic supplier catalog snapshots with the same currency. Reports SKU and numeric price differences; does not update inventory.",
+    "input": {
+      "oldCsv": "sku,price\nA,10\nB,20",
+      "newCsv": "sku,price\nA,10"
+    }
+  },
+  {
+    "actor": "bm-catalog-reconcile",
+    "name": "bm-example-catalog-mixed",
+    "title": "Compare inventory additions and removals",
+    "description": "Compare synthetic supplier catalog snapshots with the same currency. Reports SKU and numeric price differences; does not update inventory.",
+    "input": {
+      "oldCsv": "sku,price\nA,10\nB,20",
+      "newCsv": "sku,price\nA,15\nC,25"
+    }
+  },
+  {
+    "actor": "bm-catalog-reconcile",
+    "name": "bm-example-catalog-semicolon",
+    "title": "Compare semicolon-delimited price lists",
+    "description": "Compare synthetic supplier catalog snapshots with the same currency. Reports SKU and numeric price differences; does not update inventory.",
+    "input": {
+      "oldCsv": "item;amount\nA;10\nB;20",
+      "newCsv": "item;amount\nA;11\nC;30",
+      "delimiter": ";",
+      "skuColumn": "item",
+      "priceColumn": "amount"
+    }
+  },
+  {
+    "actor": "bm-csv-quality-audit",
+    "name": "bm-example-csv-duplicates",
+    "title": "Find duplicate product SKU keys",
+    "description": "Validate a fictional CSV for duplicate business keys or missing required values. Reports issues rather than repairing records.",
+    "input": {
+      "csvText": "sku,category\nA,Tools\nA,Tools",
+      "keyColumn": "sku",
+      "requiredColumns": "sku,category",
+      "delimiter": ","
+    }
+  },
+  {
+    "actor": "bm-csv-quality-audit",
+    "name": "bm-example-csv-missing",
+    "title": "Detect missing required category fields",
+    "description": "Validate a fictional CSV for duplicate business keys or missing required values. Reports issues rather than repairing records.",
+    "input": {
+      "csvText": "sku,category\nA,\nB,Tools",
+      "keyColumn": "sku",
+      "requiredColumns": "sku,category",
+      "delimiter": ","
+    }
+  },
+  {
+    "actor": "bm-csv-quality-audit",
+    "name": "bm-example-csv-normalize",
+    "title": "Find case-insensitive duplicate keys",
+    "description": "Validate a fictional CSV for duplicate business keys or missing required values. Reports issues rather than repairing records.",
+    "input": {
+      "csvText": "sku,category\nABC,Tools\nabc,Tools",
+      "keyColumn": "sku",
+      "requiredColumns": "sku,category",
+      "delimiter": ","
+    }
+  },
+  {
+    "actor": "bm-csv-quality-audit",
+    "name": "bm-example-csv-crm",
+    "title": "Check synthetic CRM import identifiers",
+    "description": "Validate a fictional CSV for duplicate business keys or missing required values. Reports issues rather than repairing records.",
+    "input": {
+      "csvText": "record_id,segment\nR1,Wholesale\nR2,\nR1,Retail",
+      "keyColumn": "record_id",
+      "requiredColumns": "record_id,segment",
+      "delimiter": ","
+    }
+  },
+  {
+    "actor": "bm-csv-quality-audit",
+    "name": "bm-example-csv-semicolon",
+    "title": "Check semicolon CSV data quality",
+    "description": "Validate a fictional CSV for duplicate business keys or missing required values. Reports issues rather than repairing records.",
+    "input": {
+      "csvText": "sku;category;price\nA;Tools;10\nB;;20",
+      "keyColumn": "sku",
+      "requiredColumns": "sku,category,price",
+      "delimiter": ";"
+    }
+  },
+  {
+    "actor": "bm-sitemap-diff",
+    "name": "bm-example-sitemap-added",
+    "title": "Find new URLs after website release",
+    "description": "Compare fictional XML sitemap snapshots. A changed lastmod is not proof of changed content; no crawling or indexing test.",
+    "input": {
+      "previousXml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/a</loc></url></urlset>",
+      "currentXml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/a</loc></url><url><loc>https://example.com/b</loc></url></urlset>",
+      "includeUnchanged": false
+    }
+  },
+  {
+    "actor": "bm-sitemap-diff",
+    "name": "bm-example-sitemap-removed",
+    "title": "Find removed URLs after migration",
+    "description": "Compare fictional XML sitemap snapshots. A changed lastmod is not proof of changed content; no crawling or indexing test.",
+    "input": {
+      "previousXml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/a</loc></url><url><loc>https://example.com/b</loc></url></urlset>",
+      "currentXml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/a</loc></url></urlset>",
+      "includeUnchanged": false
+    }
+  },
+  {
+    "actor": "bm-sitemap-diff",
+    "name": "bm-example-sitemap-lastmod",
+    "title": "Detect changed sitemap lastmod dates",
+    "description": "Compare fictional XML sitemap snapshots. A changed lastmod is not proof of changed content; no crawling or indexing test.",
+    "input": {
+      "previousXml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/a</loc><lastmod>2026-01-01</lastmod></url></urlset>",
+      "currentXml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/a</loc><lastmod>2026-02-01</lastmod></url></urlset>",
+      "includeUnchanged": false
+    }
+  },
+  {
+    "actor": "bm-sitemap-diff",
+    "name": "bm-example-sitemap-mixed",
+    "title": "Compare sitemap snapshots after migration",
+    "description": "Compare fictional XML sitemap snapshots. A changed lastmod is not proof of changed content; no crawling or indexing test.",
+    "input": {
+      "previousXml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/a</loc></url><url><loc>https://example.com/b</loc></url></urlset>",
+      "currentXml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/a</loc></url><url><loc>https://example.com/c</loc></url></urlset>",
+      "includeUnchanged": false
+    }
+  },
+  {
+    "actor": "bm-sitemap-diff",
+    "name": "bm-example-sitemap-unchanged",
+    "title": "Include unchanged URLs in sitemap report",
+    "description": "Compare fictional XML sitemap snapshots. A changed lastmod is not proof of changed content; no crawling or indexing test.",
+    "input": {
+      "previousXml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/a</loc></url><url><loc>https://example.com/b</loc></url></urlset>",
+      "currentXml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/a</loc></url><url><loc>https://example.com/c</loc></url></urlset>",
+      "includeUnchanged": true
+    }
+  },
+  {
+    "actor": "bm-shopify-catalog-analyzer",
+    "name": "bm-example-shopify-duplicates",
+    "title": "Find duplicate SKUs in Shopify exports",
+    "description": "Audit a fictional Shopify export for catalog quality before importing. No store credentials or modifications; advisory findings only.",
+    "input": {
+      "catalogCsv": "URL handle,Title,SKU,Price,Compare-at price,Product image URL,SEO title,SEO description,Option1 value\nshirt,Shirt,S1,20,30,https://example.com/a.jpg,Shirt,Demo shirt,Small\nhat,Hat,S1,15,20,https://example.com/b.jpg,Hat,Demo hat,Default Title",
+      "language": "en"
+    }
+  },
+  {
+    "actor": "bm-shopify-catalog-analyzer",
+    "name": "bm-example-shopify-prices",
+    "title": "Review invalid Shopify variant prices",
+    "description": "Audit a fictional Shopify export for catalog quality before importing. No store credentials or modifications; advisory findings only.",
+    "input": {
+      "catalogCsv": "URL handle,Title,SKU,Price,Compare-at price,Product image URL,SEO title,SEO description,Option1 value\nshirt,Shirt,S1,invalid,30,https://example.com/a.jpg,Shirt,Demo shirt,Small",
+      "language": "en"
+    }
+  },
+  {
+    "actor": "bm-shopify-catalog-analyzer",
+    "name": "bm-example-shopify-compare-at",
+    "title": "Check Shopify compare-at price consistency",
+    "description": "Audit a fictional Shopify export for catalog quality before importing. No store credentials or modifications; advisory findings only.",
+    "input": {
+      "catalogCsv": "URL handle,Title,SKU,Price,Compare-at price,Product image URL,SEO title,SEO description,Option1 value\nshirt,Shirt,S1,30,20,https://example.com/a.jpg,Shirt,Demo shirt,Small",
+      "language": "en"
+    }
+  },
+  {
+    "actor": "bm-shopify-catalog-analyzer",
+    "name": "bm-example-shopify-images",
+    "title": "Find missing Shopify product images",
+    "description": "Audit a fictional Shopify export for catalog quality before importing. No store credentials or modifications; advisory findings only.",
+    "input": {
+      "catalogCsv": "URL handle,Title,SKU,Price,Compare-at price,Product image URL,SEO title,SEO description,Option1 value\nshirt,Shirt,S1,20,30,,Shirt,Demo shirt,Small",
+      "language": "en"
+    }
+  },
+  {
+    "actor": "bm-shopify-catalog-analyzer",
+    "name": "bm-example-shopify-seo",
+    "title": "Review missing Shopify SEO fields",
+    "description": "Audit a fictional Shopify export for catalog quality before importing. No store credentials or modifications; advisory findings only.",
+    "input": {
+      "catalogCsv": "URL handle,Title,SKU,Price,Compare-at price,Product image URL,SEO title,SEO description,Option1 value\nshirt,Shirt,S1,20,30,https://example.com/a.jpg,,,Small",
+      "language": "en"
+    }
+  },
+  {
+    "actor": "bm-auditor-conciliacion",
+    "name": "bm-example-auditor-paid",
+    "title": "Reconcile fully paid invoices",
+    "description": "Reconcile fictional invoice and payment IDs with positive amounts in one currency. Review discrepancies manually; no accounting certification.",
+    "input": {
+      "facturas": "id,importe\nI1,100",
+      "pagos": "id_pago,id_factura,importe\nP1,I1,100"
+    }
+  },
+  {
+    "actor": "bm-auditor-conciliacion",
+    "name": "bm-example-auditor-partial",
+    "title": "Find partially paid invoices",
+    "description": "Reconcile fictional invoice and payment IDs with positive amounts in one currency. Review discrepancies manually; no accounting certification.",
+    "input": {
+      "facturas": "id,importe\nI1,100",
+      "pagos": "id_pago,id_factura,importe\nP1,I1,40"
+    }
+  },
+  {
+    "actor": "bm-auditor-conciliacion",
+    "name": "bm-example-auditor-unpaid",
+    "title": "Identify unpaid invoices",
+    "description": "Reconcile fictional invoice and payment IDs with positive amounts in one currency. Review discrepancies manually; no accounting certification.",
+    "input": {
+      "facturas": "id,importe\nI1,100\nI2,80",
+      "pagos": "id_pago,id_factura,importe\nP1,I1,100"
+    }
+  },
+  {
+    "actor": "bm-auditor-conciliacion",
+    "name": "bm-example-auditor-overpaid",
+    "title": "Detect invoice overpayments",
+    "description": "Reconcile fictional invoice and payment IDs with positive amounts in one currency. Review discrepancies manually; no accounting certification.",
+    "input": {
+      "facturas": "id,importe\nI1,100",
+      "pagos": "id_pago,id_factura,importe\nP1,I1,120"
+    }
+  },
+  {
+    "actor": "bm-auditor-conciliacion",
+    "name": "bm-example-auditor-unmatched",
+    "title": "Find payments without matching invoices",
+    "description": "Reconcile fictional invoice and payment IDs with positive amounts in one currency. Review discrepancies manually; no accounting certification.",
+    "input": {
+      "facturas": "id,importe\nI1,100",
+      "pagos": "id_pago,id_factura,importe\nP1,I1,100\nP2,I9,20"
+    }
+  }
+]
