@@ -1,0 +1,37 @@
+name: BM Apps - video production and n8n runtime smoke test
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/bm-apps-media-n8n.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  videos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render and validate two illustrated MP4 demos
+        run: |
+          python -m pip install Pillow
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          python bm-apps/media/render.py
+          for f in bm-apps/media/*.mp4; do ffprobe -v error -show_entries stream=width,height,codec_name -show_entries format=duration -of json "$f"; done
+      - name: Save only generated MP4 files in public repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add bm-apps/media/*.mp4
+          git diff --cached --quiet && exit 0
+          git commit -m "Publish BM-Apps illustrated commercial videos"
+          git push origin HEAD:main
+  n8n-runtime:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run eight actual n8n workflows against local authorized mock
+        run: python bm-apps/templates/runtime-test.py
