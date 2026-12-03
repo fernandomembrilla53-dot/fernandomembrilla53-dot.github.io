@@ -17,7 +17,7 @@ jobs:
           import urllib.request, urllib.error, xml.etree.ElementTree as ET
           from html.parser import HTMLParser
           base='https://fernandomembrilla53-dot.github.io/bm-apps/'
-          paths=['','guides/ecommerce-catalog-audit.html','guides/seo-migration-checklist.html','guides/csv-data-quality-and-procurement.html','guides/n8n-csv-quality-workflow.html','examples/','templates/','sitemap.xml']
+          paths=['','guides/ecommerce-catalog-audit.html','guides/seo-migration-checklist.html','guides/csv-data-quality-and-procurement.html','guides/n8n-csv-quality-workflow.html','examples/','templates/','media/','sitemap.xml']
           failed=False
           class Meta(HTMLParser):
               def __init__(self):
@@ -43,5 +43,12 @@ jobs:
                       assert r.status==200 and 'noindex' not in r.headers.get('X-Robots-Tag','').lower()
               except Exception as e:
                   print('CHECK_FAILED',url,str(e),flush=True);failed=True
+          for path in ['media/catalog-audit-es.mp4','media/seo-audit-en.mp4']:
+              try:
+                  with urllib.request.urlopen(base+path,timeout=20) as r:
+                      assert r.status==200 and 'ftyp' in r.read(32).decode('latin1'),path
+                      print('PUBLIC_MP4_OK',base+path,flush=True)
+              except Exception as e:
+                  print('CHECK_FAILED',path,str(e),flush=True);failed=True
           if failed: raise SystemExit(1)
           PY

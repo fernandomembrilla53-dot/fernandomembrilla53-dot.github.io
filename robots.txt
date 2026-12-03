@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://fernandomembrilla53-dot.github.io/bm-apps/sitemap.xml
