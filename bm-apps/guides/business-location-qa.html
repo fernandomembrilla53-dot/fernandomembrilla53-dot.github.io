@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Audit a Google Maps business export before importing to your CRM | BM-Apps</title>
+<meta name="description" content="Find likely duplicate business locations and missing data before a CRM import. A bilingual checklist and a tested sample on Apify.">
+<link rel="canonical" href="https://fernandomembrilla53-dot.github.io/bm-apps/guides/business-location-qa.html">
+<meta property="og:title" content="Clean a business location export before CRM import">
+<meta property="og:description" content="See a worked example and try BM Local Business Data QA on Apify.">
+<style>body{margin:0;background:#101820;color:#e8eef4;font:16px/1.65 system-ui,sans-serif}main{max-width:720px;padding:32px 20px;margin:auto}a{color:#a8e4d3}.cta{display:inline-block;padding:12px 16px;background:#b7e5d4;color:#142e25;font-weight:700;text-decoration:none;border-radius:8px}table{border-collapse:collapse;width:100%}th,td{padding:8px;border:1px solid #50606a;text-align:left}.hint{color:#c2cdd6}h1,h2{line-height:1.2}</style></head>
+<body><main><nav><a href="../">BM-Apps catalog / Catálogo</a></nav>
+<h1>Audit a business location export before a CRM import</h1>
+<p>If an exported location appears twice or lacks a usable website field, importing it as-is creates extra work. Use BM Local Business Data QA to produce a review queue from a dataset you are authorized to use.</p>
+<p><a class="cta" href="https://apify.com/fernando_membrilla/bm-local-business-data-qa">Try the prefilled example on Apify</a></p>
+<p class="hint">From US$0.04 per start, plus Apify platform usage. Confirm the price and memory before running.</p>
+<h2>What the tested sample shows</h2>
+<p>The example uses three fictional rows. Its real validation run returned one likely duplicate and no invalid records. It flags candidates for review; it does not remove records or contact the businesses.</p>
+<table><thead><tr><th>Input locations</th><th>Likely duplicates</th><th>Invalid records</th></tr></thead><tbody><tr><td>3</td><td>1</td><td>0</td></tr></tbody></table>
+<h2>Before importing</h2><ol><li>Use an export or dataset you have permission to process.</li><li>Run the check and review duplicate candidates and missing fields.</li><li>Fix the source data or approve each potential match in your CRM before merging.</li></ol>
+<section lang="es"><h2>Antes de importar comercios al CRM</h2><p>Probá con el ejemplo precargado o con un dataset autorizado. La prueba procesó tres filas ficticias y marcó un duplicado probable. La herramienta audita los datos: no modifica el origen, no contacta a los comercios y no elimina duplicados sola.</p><p><a href="https://apify.com/fernando_membrilla/bm-local-business-data-qa">Abrir la ficha en Apify</a>. Desde USD 0,04 por inicio más uso de plataforma.</p></section>
+<p class="hint">Need a different outcome? <a href="../#lanzamientos-apify">Compare the five new tools.</a></p>
+</main></body></html>
