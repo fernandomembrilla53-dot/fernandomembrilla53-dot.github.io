@@ -2,12 +2,22 @@ name: BM Apps - public accessibility check
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/bm-apps-public-check.yml']
+    paths: ['index.html', 'bm-apps/**', 'scripts/check_catalog.py', '.github/workflows/bm-apps-public-check.yml']
+  pull_request:
+    paths: ['index.html', 'bm-apps/**', 'scripts/check_catalog.py', '.github/workflows/bm-apps-public-check.yml']
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
+  source-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/check_catalog.py
+      - run: node bm-apps/foto/test.mjs
   public-check:
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
@@ -17,7 +27,7 @@ jobs:
           import urllib.request, urllib.error, xml.etree.ElementTree as ET
           from html.parser import HTMLParser
           base='https://fernandomembrilla53-dot.github.io/bm-apps/'
-          paths=['','guides/ecommerce-catalog-audit.html','guides/seo-migration-checklist.html','guides/csv-data-quality-and-procurement.html','guides/n8n-csv-quality-workflow.html','examples/','templates/','media/','sitemap.xml']
+          paths=['','guides/ecommerce-catalog-audit.html','guides/seo-migration-checklist.html','guides/csv-data-quality-and-procurement.html','guides/n8n-csv-quality-workflow.html','examples/','templates/','media/','guides/business-location-qa.html','foto/','sitemap.xml']
           failed=False
           class Meta(HTMLParser):
               def __init__(self):
