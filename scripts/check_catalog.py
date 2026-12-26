@@ -36,7 +36,7 @@ assert Page(root / 'index.html').canonical == base + '/bm-apps/'
 catalog = Page(site / 'index.html')
 slugs = [x.removeprefix(prefix) for x in catalog.links if x.startswith(prefix)]
 assert len(set(slugs)) >= 18, 'A published Actor disappeared from the catalog'
-assert set(slugs) >= {'my-actor-1','my-actor-2','my-actor-3','my-actor-4','bm-utm-campaign-audit'}
+assert set(slugs) >= {'seo-competitor-monitor','merchant-feed-release-guard','ppc-spend-audit','price-stock-change-alerts','bm-utm-campaign-audit'}
 locs = [x.text for x in ET.parse(site / 'sitemap.xml').getroot().findall('{*}url/{*}loc')]
 assert all(n == 1 for n in Counter(locs).values())
 assert {base + '/bm-apps/foto/', base + '/bm-apps/guides/business-location-qa.html'} <= set(locs)
