@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Free CSV checker for duplicate SKUs & missing values | BM Apps</title><meta name="description" content="Check up to 500 rows locally in your browser. Find duplicate product codes and missing fields before importing a catalog. Gratis, sin registro."><link rel="canonical" href="https://fernandomembrilla53-dot.github.io/bm-apps/csv-check/"><style>
+*{box-sizing:border-box}body{background:#101820;color:#f3faf9;font:16px/1.5 system-ui;margin:0}main{max-width:860px;margin:auto;padding:24px 5%}header,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h1{font-size:clamp(30px,5vw,48px);line-height:1.1;letter-spacing:-.04em;margin:32px 0 10px}p,small{color:#c1d1df}a{color:#a8e4d3}button,select,textarea{font:inherit;border:1px solid #536978;border-radius:8px;background:#101820;color:inherit;padding:9px 12px;max-width:100%}button{cursor:pointer;font-weight:650}button.primary{background:#a8e4d3;color:#132828;border:0;padding:12px 18px}textarea{width:100%;display:block;white-space:pre;overflow:auto;margin:10px 0;font:15px/1.6 monospace}section{padding:clamp(14px,3vw,24px);background:#1a2934;border-radius:14px;margin:20px 0}h2{font-size:21px;margin:0}li{padding:6px 0;overflow-wrap:anywhere}select{display:block;width:100%;margin:6px 0 16px}#out{border-left:4px solid #a8e4d3;overflow-wrap:anywhere}#out.bad{border-color:#ffbf80}#out:empty{display:none}ol{max-height:260px;overflow:auto;padding-left:26px}*:focus-visible{outline:3px solid #ffcf73}small{display:block;margin-top:12px}</style></head>
+<body><main><header><a href="../">BM Apps</a><button id="lang">Español</button></header>
+<h1 data-es="Detectá códigos repetidos antes de importar tu catálogo">Catch duplicate SKUs before importing your catalog</h1>
+<p data-es="Gratis y sin registro. Pegá hasta 500 filas y 100 columnas con encabezados. Los datos se procesan en tu dispositivo.">Free, no sign-up. Paste up to 500 rows and 100 columns with headers. Your data stays on your device.</p>
+<section><nav><label for="csv" data-es="Datos CSV o de Excel">CSV or spreadsheet data</label><button id="sample" data-es="Cargar ejemplo">Load sample</button></nav>
+<textarea id="csv" rows="6" spellcheck="false" autocorrect="off" autocomplete="off"></textarea>
+<label for="key" data-es="Columna que debe tener valores únicos">Column that should be unique</label><select id="key"></select>
+<nav><button class="primary" id="run" data-es="Revisar datos">Check rows</button><button id="clear" data-es="Borrar datos">Clear data</button></nav>
+<small data-es="Acepta coma, punto y coma o tabulación. Marca todas las celdas vacías y compara códigos distinguiendo mayúsculas. Máximo 250.000 caracteres.">Comma, semicolon or tab. Flags all blanks. Codes are case-sensitive. Limit 250,000 characters.</small></section>
+<section id="out" aria-live="polite"></section>
+<p data-es="¿Necesitás automatizar los controles? La versión de Apify permite elegir campos obligatorios y puede generar cargos. No enviamos tus datos a Apify.">Need recurring checks? The Apify version supports custom required fields and may incur charges. We don't send your data to Apify.</p>
+<nav><a href="https://apify.com/fernando_membrilla/bm-csv-quality-audit" data-es="Ver CSV Quality Audit en Apify">View CSV Quality Audit on Apify</a><button id="share" data-es="Copiar enlace de prueba">Copy free trial link</button></nav><p id="notice" role="status"></p>
+<script>
+const $=id=>document.getElementById(id),input=$('csv'),key=$('key'),out=$('out');
+let es=location.search.includes('lang=es')||(!location.search.includes('lang=en')&&navigator.language.startsWith('es'));
+const tr=(a,b)=>es?b:a;
+function parse(){
+let s=input.value.replace(/\n+$/,'').replace(/^\uFEFF/,'');if(input.value.length>250000||!s)throw 0;
+let sep=s.split('\n')[0].replace(/"[^"]*"/g,'').match(/[;,\t]/)?.[0]||',',rows=[],row=[],v='',q=false,end=false;
+for(let i=0;i<=s.length;i++){let c=s[i]??'\n';
+if(q){if(c==='"'){if(s[i+1]==='"'){v+=c;i++}else{q=false;end=true}}else v+=c;continue}
+if(c===sep||c==='\n'){row.push(v.trim());v='';end=false;if(c==='\n'){rows.push(row);row=[];if(rows.length>501)throw 0}}
+else if(c==='"'&&!v&&!end)q=true;else if(end)throw 0;else v+=c}
+if(q||rows[0].length>100||rows.length<2||rows[0].some(x=>!x)||new Set(rows[0]).size!==rows[0].length||rows.some(r=>r.length!==rows[0].length))throw 0;return rows}
+function check(show=true){let prev=key.value;key.replaceChildren();out.replaceChildren();out.className='';let data;
+try{data=parse()}catch{if(show){out.className='bad';out.textContent=tr('Check the size, unique headers, quotes and column count. Include at least one data row.','Revisá el tamaño, encabezados únicos, comillas y cantidad de columnas. Incluí al menos una fila de datos.')}return}
+let h=data.shift();h.forEach(x=>key.add(new Option(x,x)));if(h.includes(prev))key.value=prev;if(!show)return;
+let seen=new Map(),d=0,b=0,list=document.createElement('ol'),title=document.createElement('h2');
+function flag(i,t){if(list.children.length>=50)return;let li=document.createElement('li');li.textContent=tr('Record ','Registro ')+(i+1)+' · '+t;list.append(li)}
+data.forEach((r,i)=>{let k=r[key.selectedIndex];if(k&&seen.has(k)){d++;flag(i,k+tr(' repeats record ',' repite el registro ')+seen.get(k))}else if(k)seen.set(k,i+1);r.forEach((v,j)=>{if(!v){b++;flag(i,tr('Missing ','Falta ')+h[j])}})});
+title.textContent=tr(data.length+' records · '+d+' repeated keys · '+b+' blank cells',data.length+' registros · '+d+' claves repetidas · '+b+' celdas vacías');out.append(title);if(d+b){out.className='bad';out.append(list)}let note=document.createElement('small');note.textContent=tr('Record 1 is the first row after headers. Up to 50 findings shown.','El registro 1 es la primera fila después de los encabezados. Se muestran hasta 50 hallazgos.');out.append(note)}
+function language(){document.documentElement.lang=es?'es':'en';document.querySelectorAll('[data-es]').forEach(e=>{e.dataset.en??=e.textContent;e.textContent=es?e.dataset.es:e.dataset.en});$('lang').textContent=es?'English':'Español';$('notice').textContent=''}
+function sample(){input.value='SKU,Product,Price\nA01,USB cable,10\nB02,Adapter,15\nA01,USB cable,12\nC03,Charger,';key.replaceChildren();check()}
+$('lang').onclick=()=>{es=!es;language();check(!!input.value)};$('run').onclick=()=>check();$('sample').onclick=sample;input.oninput=()=>check(false);$('clear').onclick=()=>{input.value='';check(false);input.focus()};$('share').onclick=async()=>{let url=document.querySelector('link[rel=canonical]').href+'?lang='+document.documentElement.lang;try{await navigator.clipboard.writeText(url);$('notice').textContent=tr('Link copied','Enlace copiado')}catch{$('notice').textContent=url}};language();sample()
+</script></main></body></html>
